@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MinasCar Veículos | Belo Horizonte</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#inicio" class="logo">
+    <div class="logo-icon">MC</div>
+    <div class="logo-text">
+      <span class="logo-main">MinasCar</span>
+      <span class="logo-sub">Veículos</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#destaques">Destaques</a></li>
+    <li><a href="#estoque">Estoque</a></li>
+    <li><a href="#localizacao">Localização</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <a href="https://wa.me/5531999999999" class="nav-cta" target="_blank">WhatsApp</a>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#sobre" onclick="toggleMenu()">Sobre</a>
+  <a href="#destaques" onclick="toggleMenu()">Destaques</a>
+  <a href="#estoque" onclick="toggleMenu()">Estoque</a>
+  <a href="#localizacao" onclick="toggleMenu()">Localização</a>
+  <a href="#contato" onclick="toggleMenu()">Contato</a>
+  <a href="https://wa.me/5531999999999" target="_blank" style="color:var(--gold)">WhatsApp ↗</a>
+</div>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-decor"></div>
+  <div class="hero-line"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Belo Horizonte · Desde 2015</div>
+    <h1 class="hero-title">
+      Seu próximo carro
+      <em>está aqui.</em>
+    </h1>
+    <p class="hero-subtitle">Desde 2015, a MinasCar Veículos oferece carros usados e seminovos com qualidade, procedência e preços justos na região de Belo Horizonte.</p>
+    <p class="hero-subtitle" style="font-size:14px;margin-top:-16px;margin-bottom:40px;color:rgba(245,242,236,0.5)">Na MinasCar Veículos, nosso objetivo é ajudar você a encontrar o carro ideal com segurança e transparência. Trabalhamos com veículos revisados, atendimento especializado e as melhores oportunidades do mercado.</p>
+    <div class="hero-actions">
+      <a href="#estoque" class="btn-primary">
+        Ver veículos disponíveis
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#contato" class="btn-outline">Fale conosco</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num">+9</div>
+      <div class="stat-label">Anos de mercado</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">+500</div>
+      <div class="stat-label">Carros vendidos</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Procedência</div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Role</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="sobre-grid">
+    <div class="sobre-img-wrap fade-in">
+      <div class="sobre-img-frame"></div>
+      <img class="sobre-img" src="carros.png" alt="MinasCar Showroom">
+      <div class="sobre-badge">
+        <div class="sobre-badge-num">9+</div>
+        <div class="sobre-badge-text">Anos de tradição</div>
+      </div>
+    </div>
+    <div class="sobre-text fade-in fade-in-delay-1">
+      <div class="section-label">Nossa história</div>
+      <h2 class="section-title">Sobre a <span>MinasCar</span> Veículos</h2>
+      <div class="divider"></div>
+      <p>A MinasCar Veículos é uma concessionária especializada na venda de carros usados e seminovos, atuando na região de Belo Horizonte desde 2015.</p>
+      <p>Ao longo dos anos, construímos uma reputação baseada em confiança, transparência e qualidade no atendimento. Todos os nossos veículos passam por uma análise criteriosa para garantir segurança e bom desempenho para nossos clientes.</p>
+      <p>Nosso objetivo é oferecer uma experiência simples e segura na compra do seu veículo, ajudando cada cliente a encontrar o carro ideal para suas necessidades. Na MinasCar Veículos, acreditamos que comprar um carro deve ser uma experiência tranquila, segura e satisfatória.</p>
+      <div class="sobre-features">
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <div class="feature-title">Procedência</div>
+            <div class="feature-desc">Todos os veículos com histórico verificado</div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <div>
+            <div class="feature-title">Garantia</div>
+            <div class="feature-desc">Segurança na sua compra sempre</div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div>
+            <div class="feature-title">Atendimento</div>
+            <div class="feature-desc">Equipe dedicada e experiente</div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <div>
+            <div class="feature-title">Financiamento</div>
+            <div class="feature-desc">Melhores taxas do mercado</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTAQUES -->
+<section id="destaques">
+  <div class="destaques-header">
+    <div>
+      <div class="section-label fade-in">Seleção especial</div>
+      <h2 class="section-title fade-in">Veículos em <span>Destaque</span></h2>
+      <p class="fade-in" style="font-size:15px;color:rgba(245,242,236,0.55);max-width:520px;margin-top:12px;line-height:1.75">Veja alguns dos carros que estão em destaque no nosso estoque. São veículos selecionados pela qualidade, ótimo estado de conservação e excelente custo-benefício. Não perca essas oportunidades!</p>
+    </div>
+    <a href="#estoque" class="btn-outline fade-in">Ver todo o estoque</a>
+  </div>
+
+  <div class="destaques-grid">
+    <div class="car-card featured fade-in">
+      <div class="car-img-wrap">
+        <span class="car-tag">Destaque</span>
+        <img class="car-img" src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80" alt="BMW 320i">
+        <div class="car-overlay">
+          <a href="#contato" class="btn-sm">Ver detalhes</a>
+        </div>
+      </div>
+      <div class="car-info">
+        <div class="car-name">BMW 320i Sport</div>
+        <div class="car-meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>2021</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>38.000 km</span>
+          <span>Automático</span>
+        </div>
+        <div class="car-price-row">
+          <span class="car-price">R$ 189.900</span>
+          <a href="#contato" class="btn-sm">Detalhes</a>
+        </div>
+      </div>
+    </div>
+    <div class="car-card fade-in fade-in-delay-1">
+      <div class="car-img-wrap">
+        <span class="car-tag">Novo no estoque</span>
+        <img class="car-img" src="corollaxeifrente.webp" alt="Toyota Corolla">
+        <div class="car-overlay"><a href="#contato" class="btn-sm">Ver detalhes</a></div>
+      </div>
+      <div class="car-info">
+        <div class="car-name">Toyota Corolla XEi</div>
+        <div class="car-meta">
+          <span>2022</span>
+          <span>44.000 km</span>
+          <span>Automático</span>
+        </div>
+        <div class="car-price-row">
+          <span class="car-price">R$ 142.000</span>
+          <a href="#contato" class="btn-sm">Detalhes</a>
+        </div>
+      </div>
+    </div>
+    <div class="car-card fade-in fade-in-delay-2">
+      <div class="car-img-wrap">
+        <img class="car-img" src="jeep-compass-2025-longitude-4.webp" alt="Jeep Compass">
+        <div class="car-overlay"><a href="#contato" class="btn-sm">Ver detalhes</a></div>
+      </div>
+      <div class="car-info">
+        <div class="car-name">Jeep Compass Longitude</div>
+        <div class="car-meta">
+          <span>2023</span>
+          <span>22.000 km</span>
+          <span>Automático</span>
+        </div>
+        <div class="car-price-row">
+          <span class="car-price">R$ 167.500</span>
+          <a href="#contato" class="btn-sm">Detalhes</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESTOQUE -->
+<section id="estoque">
+  <div class="section-label fade-in">Estoque completo</div>
+  <h2 class="section-title fade-in">Veículos <span>Disponíveis</span></h2>
+  <div class="divider"></div>
+  <p class="fade-in" style="font-size:15px;color:rgba(245,242,236,0.55);max-width:640px;line-height:1.8;margin-bottom:36px">Confira alguns dos veículos disponíveis em nosso estoque. Trabalhamos com carros selecionados, revisados e com procedência garantida. Aqui você encontra opções para diferentes perfis e necessidades, sempre com preços competitivos e condições especiais. Clique em um veículo para ver mais detalhes ou entre em contato conosco.</p>
+
+  <div class="filter-bar fade-in">
+    <button class="filter-btn active" onclick="filterCars('todos', this)">Todos</button>
+    <button class="filter-btn" onclick="filterCars('sedans', this)">Sedãs</button>
+    <button class="filter-btn" onclick="filterCars('suvs', this)">SUVs</button>
+    <button class="filter-btn" onclick="filterCars('hatches', this)">Hatches</button>
+    <button class="filter-btn" onclick="filterCars('pickups', this)">Pickups</button>
+  </div>
+
+  <div class="estoque-grid" id="estoqueGrid">
+    <!-- Dynamically generated cards -->
+  </div>
+</section>
+
+<!-- VANTAGENS -->
+<section id="vantagens">
+  <div class="vantagens-inner">
+    <div>
+      <div class="section-label fade-in">Por que nos escolher</div>
+      <h2 class="section-title fade-in">Por que escolher a <span>MinasCar?</span></h2>
+      <div class="divider"></div>
+      <div class="vantagens-list fade-in">
+        <div class="vantagem-item">
+          <div class="vantagem-num">01</div>
+          <div class="vantagem-text">
+            <div class="vantagem-title">Qualidade garantida</div>
+            <div class="vantagem-desc">Todos os veículos passam por avaliação técnica completa antes da venda, assegurando segurança e bom desempenho.</div>
+          </div>
+        </div>
+        <div class="vantagem-item">
+          <div class="vantagem-num">02</div>
+          <div class="vantagem-text">
+            <div class="vantagem-title">Confiança e transparência</div>
+            <div class="vantagem-desc">Informações claras e completas sobre cada veículo. Sem surpresas, sem letras miúdas — só honestidade.</div>
+          </div>
+        </div>
+        <div class="vantagem-item">
+          <div class="vantagem-num">03</div>
+          <div class="vantagem-text">
+            <div class="vantagem-title">Experiência no mercado</div>
+            <div class="vantagem-desc">Mais de 10 anos atuando na região de Belo Horizonte. Somos referência em seminovos e usados na cidade.</div>
+          </div>
+        </div>
+        <div class="vantagem-item">
+          <div class="vantagem-num">04</div>
+          <div class="vantagem-text">
+            <div class="vantagem-title">Atendimento especializado</div>
+            <div class="vantagem-desc">Nossa equipe ajuda você a escolher o carro ideal de acordo com seu perfil, necessidade e orçamento.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="vantagens-img-wrap fade-in">
+      <div class="vantagens-accent"></div>
+      <div class="vantagens-accent2"></div>
+      <img class="vantagens-img" src="frente.png" alt="Atendimento MinasCar">
+    </div>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section id="localizacao" style="background:var(--black);padding-top:0">
+  <div style="background:var(--dark3);padding:60px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center" class="localizacao-inner">
+    <div class="fade-in">
+      <div class="section-label">Nossa localização</div>
+      <h2 class="section-title" style="font-size:clamp(30px,4vw,48px)">Venha nos <span>visitar</span></h2>
+      <div class="divider"></div>
+      <p style="font-size:15px;color:rgba(245,242,236,0.6);line-height:1.8;margin-bottom:24px">Estamos localizados na região de Belo Horizonte – Minas Gerais, atendendo clientes de toda a região metropolitana. Venha nos visitar e conhecer de perto nossos veículos.</p>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div style="display:flex;gap:14px;align-items:flex-start">
+          <div style="width:38px;height:38px;background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--gold)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div style="font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:4px">Endereço</div>
+            <div style="font-size:14px;color:rgba(245,242,236,0.75);line-height:1.6">Av. Antônio Carlos, 2880 — Pampulha<br>Belo Horizonte, MG — CEP 31270-010</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:14px;align-items:flex-start">
+          <div style="width:38px;height:38px;background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--gold)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <div style="font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:4px">Horário</div>
+            <div style="font-size:14px;color:rgba(245,242,236,0.75);line-height:1.6">Segunda a Sexta: 8h às 18h<br>Sábados: 8h às 13h</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="fade-in fade-in-delay-1" style="position:relative">
+      <div style="width:100%;aspect-ratio:16/9;background:var(--dark2);border:1px solid rgba(201,168,76,0.15);overflow:hidden;position:relative">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3750.5!2d-43.9345!3d-19.8657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDUxJzU2LjUiUyA0M8KwNTYnMDQuMiJX!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+          width="100%" height="100%" style="border:0;filter:grayscale(80%) contrast(1.1) invert(5%)" allowfullscreen="" loading="lazy">
+        </iframe>
+        <div style="position:absolute;bottom:16px;right:16px;background:var(--gold);padding:8px 16px;font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--black)">
+          📍 Belo Horizonte, MG
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="section-label fade-in">Fale conosco</div>
+  <h2 class="section-title fade-in">Entre em <span>Contato</span></h2>
+  <div class="divider"></div>
+  <p class="fade-in" style="font-size:15px;color:rgba(245,242,236,0.55);max-width:560px;line-height:1.8;margin-bottom:50px">Tem alguma dúvida ou quer saber mais sobre um veículo? Nossa equipe está pronta para ajudar você a encontrar o carro ideal. Entre em contato pelo formulário abaixo ou fale conosco diretamente pelo WhatsApp. Será um prazer atender você!</p>
+
+  <div class="contato-grid">
+    <div class="contato-info fade-in">
+      <div class="info-block">
+        <div class="info-label">Endereço</div>
+        <div class="info-val">Av. Antônio Carlos, 2880 — Pampulha<br>Belo Horizonte, MG — CEP 31270-010</div>
+      </div>
+      <div class="info-block">
+        <div class="info-label">Horário de funcionamento</div>
+        <div class="info-val">Segunda a Sexta: 8h às 18h<br>Sábados: 8h às 13h</div>
+      </div>
+      <div class="info-block">
+        <div class="info-label">Contato</div>
+        <div class="info-val">
+          <a href="tel:+5531999999999">(31) 9 9999-9999</a><br>
+          <a href="/cdn-cgi/l/email-protection#90f3fffee4f1e4ffd0fdf9fef1e3f3f1e2e6f5f9f3e5fcffe3bef3fffdbef2e2"><span class="__cf_email__" data-cfemail="7d1e1213091c09123d1014131c0e1e1c0f0b18141e0811120e531e1210531f0f">[email&#160;protected]</span></a>
+        </div>
+      </div>
+      <a href="https://wa.me/5531999999999?text=Olá!%20Tenho%20interesse%20em%20um%20veículo." target="_blank" class="whatsapp-btn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chamar no WhatsApp
+      </a>
+    </div>
+
+    <div class="fade-in fade-in-delay-1">
+      <form class="contact-form" onsubmit="submitForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Nome completo</label>
+            <input class="form-input" type="text" placeholder="Seu nome" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">E-mail</label>
+            <input class="form-input" type="email" placeholder="seu@email.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Telefone</label>
+          <input class="form-input" type="tel" placeholder="(31) 9 0000-0000">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Mensagem</label>
+          <textarea class="form-textarea" placeholder="Qual veículo você tem interesse? Deixe sua mensagem aqui..." required></textarea>
+        </div>
+        <button type="submit" class="form-submit">Enviar mensagem →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#inicio" class="logo" style="margin-bottom:0">
+        <div class="logo-icon">MC</div>
+        <div class="logo-text">
+          <span class="logo-main">MinasCar</span>
+          <span class="logo-sub">Veículos</span>
+        </div>
+      </a>
+      <p>Desde 2015 oferecendo qualidade, confiança e os melhores carros usados em Belo Horizonte. Atendimento via WhatsApp.</p>
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://wa.me/5531999999999" class="social-link" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre nós</a></li>
+        <li><a href="#destaques">Destaques</a></li>
+        <li><a href="#estoque">Estoque</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Serviços</h4>
+      <ul>
+        <li><a href="#">Compra de veículos</a></li>
+        <li><a href="#">Venda de seminovos</a></li>
+        <li><a href="#">Troca de veículos</a></li>
+        <li><a href="#">Financiamento</a></li>
+        <li><a href="#">Avaliação gratuita</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Localização</h4>
+      <address>
+        Av. Antônio Carlos, 2880<br>
+        Pampulha<br>
+        Belo Horizonte, MG<br>
+        CEP 31270-010<br><br>
+        (31) 9 9999-9999
+      </address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2026 <span>MinasCar Veículos</span> – Todos os direitos reservados</p>
+    <p class="footer-copy">📍 Belo Horizonte - MG &nbsp;|&nbsp; 📞 Atendimento via WhatsApp</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
